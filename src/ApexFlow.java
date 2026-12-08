@@ -5,9 +5,6 @@ interface DiagnosticSystem {
     void runDiagnostic();
 }
 
-// ==========================================
-// ABSTRACT VEHICLE CLASS
-// ==========================================
 abstract class Vehicle implements DiagnosticSystem {
 
     private static int vehicleCounter = 1000;
@@ -36,12 +33,10 @@ abstract class Vehicle implements DiagnosticSystem {
         this.vehicleType = vehicleType;
     }
 
-    // Overloaded constructor
     public Vehicle(String brand, String model) {
         this(brand, model, "Sports Car");
     }
 
-    // Getters
     public String getVehicleID() {
         return vehicleID;
     }
@@ -144,7 +139,6 @@ abstract class Vehicle implements DiagnosticSystem {
         wheelType = wheels;
     }
 
-    // Accessory methods
     public boolean addAccessory(String accessory) {
         return accessories.add(accessory);
     }
@@ -155,7 +149,6 @@ abstract class Vehicle implements DiagnosticSystem {
 
     public abstract String getPerformanceClass();
 
-    // Display vehicle information
     public void displayVehicle() {
 
         System.out.println("\n========== VEHICLE INFORMATION ==========");
@@ -190,9 +183,6 @@ abstract class Vehicle implements DiagnosticSystem {
     }
 }
 
-// ==========================================
-// SPORTS CAR CLASS
-// ==========================================
 class SportsCar extends Vehicle {
 
     public SportsCar(String brand, String model) {
@@ -216,9 +206,6 @@ class SportsCar extends Vehicle {
     }
 }
 
-// ==========================================
-// SUV CLASS
-// ==========================================
 class SUV extends Vehicle {
 
     public SUV(String brand, String model) {
@@ -242,9 +229,6 @@ class SUV extends Vehicle {
     }
 }
 
-// ==========================================
-// PLAYER CLASS
-// ==========================================
 class Player {
 
     private static int playerCounter = 1000;
@@ -301,9 +285,6 @@ class Player {
     }
 }
 
-// ==========================================
-// MAIN APEXFLOW CLASS
-// ==========================================
 public class ApexFlow {
 
     static Scanner input = new Scanner(System.in);
@@ -324,8 +305,6 @@ public class ApexFlow {
         "Toyota"
     };
 
-    // Vehicle database
-    // Format: Brand, Model, Type
     static String[][] VEHICLES = {
 
         {"BMW", "M3", "Sports Car"},
@@ -403,9 +382,6 @@ public class ApexFlow {
     static Player player;
     static boolean systemRunning = true;
 
-    // ==========================================
-    // MAIN METHOD
-    // ==========================================
     public static void main(String[] args) {
 
         System.out.println("==============================================");
@@ -475,9 +451,6 @@ public class ApexFlow {
         }
     }
 
-    // ==========================================
-    // PLAYER REGISTRATION
-    // ==========================================
     public static void registerPlayer() {
 
         System.out.println("\n========== PLAYER REGISTRATION ==========");
@@ -502,9 +475,6 @@ public class ApexFlow {
         System.out.println("Player ID: " + player.getPlayerID());
     }
 
-    // ==========================================
-    // MAIN MENU
-    // ==========================================
     public static void displayMainMenu() {
 
         System.out.println("\n==============================================");
@@ -522,9 +492,6 @@ public class ApexFlow {
         System.out.println("==============================================");
     }
 
-    // ==========================================
-    // VEHICLE SELECTION
-    // ==========================================
     public static void selectVehicle() {
 
         while (true) {
@@ -605,9 +572,6 @@ public class ApexFlow {
         }
     }
 
-    // ==========================================
-    // VEHICLE CUSTOMIZATION
-    // ==========================================
     public static void customizeVehicle() {
 
         Vehicle vehicle = player.getCurrentVehicle();
@@ -746,9 +710,6 @@ public class ApexFlow {
         }
     }
 
-    // ==========================================
-    // ACCESSORY MANAGEMENT
-    // ==========================================
     public static void manageAccessories() {
 
         Vehicle vehicle = player.getCurrentVehicle();
@@ -888,9 +849,6 @@ public class ApexFlow {
         }
     }
 
-    // ==========================================
-    // VEHICLE DIAGNOSTIC
-    // ==========================================
     public static void runVehicleDiagnostic() {
 
         Vehicle vehicle = player.getCurrentVehicle();
@@ -904,9 +862,6 @@ public class ApexFlow {
         player.incrementDiagnosticCount();
     }
 
-    // ==========================================
-    // GEAR AND RPM DIAGNOSTIC
-    // ==========================================
     public static void gearRPMDiagnostic() {
 
         Vehicle vehicle = player.getCurrentVehicle();
@@ -964,7 +919,6 @@ public class ApexFlow {
             );
         }
 
-        // Simulated lower gear estimate
         if (gear > 1) {
 
             double downshiftRPM =
@@ -1003,9 +957,6 @@ public class ApexFlow {
         player.incrementDiagnosticCount();
     }
 
-    // ==========================================
-    // EXPECTED RPM CALCULATION
-    // ==========================================
     public static double getExpectedRPM(double speed, int gear) {
 
         double[] gearMultiplier = {
@@ -1021,9 +972,6 @@ public class ApexFlow {
         return (speed * 34) * gearMultiplier[gear];
     }
 
-    // ==========================================
-    // SYSTEM STATUS
-    // ==========================================
     public static void displaySystemStatus() {
 
         System.out.println("\n========== APEXFLOW SYSTEM STATUS ==========");
@@ -1051,9 +999,6 @@ public class ApexFlow {
         System.out.println("============================================");
     }
 
-    // ==========================================
-    // INPUT METHODS
-    // ==========================================
     public static int readInt(String message) {
 
         while (true) {
