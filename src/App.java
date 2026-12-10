@@ -19,10 +19,6 @@ public class App {
             distance
         );
 
-<<<<<<< HEAD
-=======
-
->>>>>>> 2f79a2225f8a7313734ae258d87f9a8d16ae8534
         Vehicle player = selectCar();
 
         if (player == null) {
@@ -34,10 +30,6 @@ public class App {
 
         displayCarDetails(player);
 
-<<<<<<< HEAD
-
-=======
->>>>>>> 2f79a2225f8a7313734ae258d87f9a8d16ae8534
         System.out.println("\n========== ADD OPPONENTS ==========");
 
         while (true) {
@@ -66,10 +58,6 @@ public class App {
 
         race.displayRaceInfo();
 
-<<<<<<< HEAD
-
-=======
->>>>>>> 2f79a2225f8a7313734ae258d87f9a8d16ae8534
         System.out.println("\n====================================");
         System.out.println("             RACE START!");
         System.out.println("====================================");
