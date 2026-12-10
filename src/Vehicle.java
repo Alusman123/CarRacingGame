@@ -8,7 +8,6 @@ public abstract class Vehicle implements Drivable {
 
     private static int totalVehicles = 0;
 
-    // Constructor overloading
     public Vehicle(String name, double maxSpeed) {
         this(name, maxSpeed, new Engine());
     }
@@ -42,10 +41,8 @@ public abstract class Vehicle implements Drivable {
         totalVehicles++;
     }
 
-    // Abstract method
     protected abstract double getAcceleration();
 
-    // Method overloading
     @Override
     public void accelerate() {
         accelerate(1.0);
@@ -101,7 +98,6 @@ public abstract class Vehicle implements Drivable {
         return engine.activateTurbo();
     }
 
-    // Getters
     public String getName() {
         return name;
     }
@@ -122,7 +118,6 @@ public abstract class Vehicle implements Drivable {
         return engine;
     }
 
-    // Static method
     public static int getTotalVehicles() {
         return totalVehicles;
     }

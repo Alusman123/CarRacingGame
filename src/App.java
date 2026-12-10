@@ -12,7 +12,7 @@ public class App {
         System.out.println("====================================");
 
         double distance = readNumber(
-            "\nEnter race distance in meters: "
+            "\nEnter race distance in meters (e.g., 1000): "
         );
 
         Race race = new Race(
@@ -20,7 +20,6 @@ public class App {
             distance
         );
 
-        // PLAYER CAR SELECTION
         Vehicle player = selectCar();
 
         if (player == null) {
@@ -32,7 +31,7 @@ public class App {
 
         displayCarDetails(player);
 
-        // OPPONENT SELECTION
+
         System.out.println("\n========== ADD OPPONENTS ==========");
 
         while (true) {
@@ -61,7 +60,7 @@ public class App {
 
         race.displayRaceInfo();
 
-        // RACE START
+
         System.out.println("\n====================================");
         System.out.println("             RACE START!");
         System.out.println("====================================");
