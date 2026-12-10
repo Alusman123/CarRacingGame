@@ -41,7 +41,6 @@ public abstract class Vehicle implements Drivable {
         totalVehicles++;
     }
 
-    // Abstract method
     protected abstract double getAcceleration();
 
     @Override

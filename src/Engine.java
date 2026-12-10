@@ -11,7 +11,7 @@ public class Engine {
         this("Standard Engine", 150);
     }
 
-    // Overloaded constructor
+
     public Engine(String engineType, int horsepower) {
 
         if (horsepower <= 0) {

@@ -67,7 +67,6 @@ public class Race {
 
         for (Vehicle vehicle : vehicles) {
 
-            // Opponents are controlled by the computer
             if (vehicle != player) {
                 vehicle.accelerate();
             }
