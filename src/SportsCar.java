@@ -1,4 +1,3 @@
-
 public class SportsCar extends Vehicle {
 
     private double acceleration;

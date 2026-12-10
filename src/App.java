@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 
 public class App {
@@ -19,6 +20,7 @@ public class App {
             distance
         );
 
+        // PLAYER CAR SELECTION
         Vehicle player = selectCar();
 
         if (player == null) {
@@ -30,6 +32,7 @@ public class App {
 
         displayCarDetails(player);
 
+        // OPPONENT SELECTION
         System.out.println("\n========== ADD OPPONENTS ==========");
 
         while (true) {
@@ -58,7 +61,7 @@ public class App {
 
         race.displayRaceInfo();
 
-
+        // RACE START
         System.out.println("\n====================================");
         System.out.println("             RACE START!");
         System.out.println("====================================");
@@ -116,6 +119,7 @@ public class App {
             winner = race.playRound(player);
         }
 
+        // RESULTS
         System.out.println("\n====================================");
         System.out.println("            RACE FINISHED!");
         System.out.println("====================================");
@@ -131,6 +135,7 @@ public class App {
         displayStatistics();
     }
 
+    // CAR SELECTION MENU
     private static Vehicle selectCar() {
 
         System.out.println("\n====================================");
@@ -222,6 +227,7 @@ public class App {
         }
     }
 
+    // DISPLAY CAR INFORMATION
     private static void displayCarDetails(Vehicle car) {
 
         System.out.println("\n========== YOUR SELECTED CAR ==========");
@@ -248,6 +254,7 @@ public class App {
         System.out.println("=======================================");
     }
 
+    // INPUT VALIDATION
     private static int readInteger(String prompt) {
 
         while (true) {
@@ -286,6 +293,7 @@ public class App {
         }
     }
 
+    // STATIC METHOD
     private static void displayStatistics() {
 
         System.out.println("\n========== GAME STATISTICS ==========");

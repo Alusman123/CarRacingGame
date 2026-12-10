@@ -9,7 +9,7 @@ public class Race {
 
     private static int totalRaces = 0;
 
-
+    // Constructor overloading
     public Race(double finishDistance) {
         this("Car Racing Championship", finishDistance);
     }
@@ -37,6 +37,7 @@ public class Race {
         totalRaces++;
     }
 
+    // Method overloading
     public void addVehicle(Vehicle vehicle) {
         addVehicle(vehicle, true);
     }
@@ -67,6 +68,7 @@ public class Race {
 
         for (Vehicle vehicle : vehicles) {
 
+            // Opponents are controlled by the computer
             if (vehicle != player) {
                 vehicle.accelerate();
             }

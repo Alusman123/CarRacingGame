@@ -1,4 +1,3 @@
-
 public class Engine {
 
     private String engineType;
@@ -7,11 +6,12 @@ public class Engine {
 
     private static int totalEngines = 0;
 
+    // Default constructor
     public Engine() {
         this("Standard Engine", 150);
     }
 
-
+    // Overloaded constructor
     public Engine(String engineType, int horsepower) {
 
         if (horsepower <= 0) {
@@ -54,7 +54,7 @@ public class Engine {
     }
 
     public void afterAcceleration() {
-
+        // Standard engine behavior
     }
 
     public boolean activateTurbo() {
