@@ -21,7 +21,7 @@ public class App {
 
         Vehicle player = selectCar();
 
-        if (player == null) {
+        if (player == null) {   
             System.out.println("Thanks for playing!");
             return;
         }
